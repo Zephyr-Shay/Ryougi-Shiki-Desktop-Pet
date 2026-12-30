@@ -40,36 +40,6 @@
 （这样作者可以看到有多少人在用我的作品qwq）
 </details>
 
-## 下载校验与升级
-
-<details>
-<summary>如何校验 Windows 公测包？</summary>
-
-在下载目录打开 PowerShell，执行以下命令。
-
-```powershell
-(Get-FileHash -Algorithm SHA256 -LiteralPath '.\Ryougi-Shiki-Desktop-Pet-v1.0-beta-win-x64.zip').Hash
-```
-
-请将输出结果与下面的 v1.0 公测包 SHA-256 校验值逐位比对。
-
-```text
-7FE7F982F64048F329AFC768CD73F678F98D238A7568D999885EDAC8E56810CA
-```
-
-若不一致，请勿运行。
-
-</details>
-
-<details>
-<summary>如何退出桌宠，保留存档升级？</summary>
-
-右键点击系统托盘里的角色图标，选择「退出两仪式桌宠」。备份 `%APPDATA%\LabMem\ShikiDesktopPet`，把新版完整解压到单独的文件夹，再启动新版。
-
-从 0.21.0 起，各版本共用存档。请勿同时运行两个版本，也不要用重置来升级。从更早的版本升级，请在首次启动前阅读包内的《升级说明.txt》。
-
-</details>
-
 ## 给我留言
 
 在 **设置 → 关于我们 → 联系作者** 里给我留言，建议留下联系方式，方便我及时回复！
